@@ -1,0 +1,15 @@
+# Web Framework & Interface
+streamlit>=1.30.0
+
+# Data Manipulation & Excel Storage
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# LLM Integration
+google-genai>=0.1.0
+
+# HTTP Requests & APIs
+requests>=2.31.0
+
+# Environment Management
+python-dotenv>=1.0.0

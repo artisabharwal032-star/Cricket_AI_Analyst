@@ -1,0 +1,13 @@
+# Sensitive API Keys
+.env
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
